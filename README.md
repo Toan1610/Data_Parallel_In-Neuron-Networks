@@ -31,3 +31,4 @@ To run parallel program, use this command:<br>
 mpiexec -n num_processors python main.py
 ```
 
+"# Data_Parallel_In-Neuron-Networks" 
